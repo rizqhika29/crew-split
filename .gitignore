@@ -1,0 +1,9 @@
+﻿.deploy_key
+.suite_accounts.json
+.suite_journal.json
+test-results.json
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env

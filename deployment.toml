@@ -1,0 +1,3 @@
+[deployment]
+network = "studionet"
+contracts = ["crew_split.py"]
